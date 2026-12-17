@@ -1,9 +1,7 @@
 class Solution {
     public int longestOnes(int[] nums, int k) {
-        int left = 0;
-        int right = 0;
-        int zeros = 0;
-        int maxLength = Integer.MIN_VALUE;
+        int left = 0 , right = 0 , zeros = 0;
+        int maxLen = Integer.MIN_VALUE;
         while(right<nums.length){
             if(nums[right]==0){
                 zeros++;
@@ -17,8 +15,8 @@ class Solution {
                     left++;
                 }
             }
-                if(right-left>maxLength) maxLength = right-left;
+            if(right-left>maxLen) maxLen = right-left;
         }
-        return maxLength;
+        return maxLen;
     }
 }
