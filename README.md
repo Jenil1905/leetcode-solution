@@ -58,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0977-squares-of-a-sorted-array](https://github.com/Jenil1905/leetcode-solution/tree/master/0977-squares-of-a-sorted-array) |
 | [1004-max-consecutive-ones-iii](https://github.com/Jenil1905/leetcode-solution/tree/master/1004-max-consecutive-ones-iii) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/Jenil1905/leetcode-solution/tree/master/1011-capacity-to-ship-packages-within-d-days) |
+| [1053-previous-permutation-with-one-swap](https://github.com/Jenil1905/leetcode-solution/tree/master/1053-previous-permutation-with-one-swap) |
 | [1200-minimum-absolute-difference](https://github.com/Jenil1905/leetcode-solution/tree/master/1200-minimum-absolute-difference) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/Jenil1905/leetcode-solution/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/Jenil1905/leetcode-solution/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
@@ -178,6 +179,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0678-valid-parenthesis-string](https://github.com/Jenil1905/leetcode-solution/tree/master/0678-valid-parenthesis-string) |
 | [0680-valid-palindrome-ii](https://github.com/Jenil1905/leetcode-solution/tree/master/0680-valid-palindrome-ii) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Jenil1905/leetcode-solution/tree/master/0921-minimum-add-to-make-parentheses-valid) |
+| [1053-previous-permutation-with-one-swap](https://github.com/Jenil1905/leetcode-solution/tree/master/1053-previous-permutation-with-one-swap) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/Jenil1905/leetcode-solution/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/Jenil1905/leetcode-solution/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/Jenil1905/leetcode-solution/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
